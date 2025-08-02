@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Landing Page F1</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="assets/logoF1.png" alt="logo" width="160" height="40" />
+
+        <button class="menu-toggle" id="menuToggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul id="navLinks">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Result</a></li>
+          <li><a href="#">Drivers</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div id="content">
+        <article>
+          <div class="topNews">
+            <img
+              src="https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000000/fom-website/2025/Belgium/GENERAL%20CROP%20-%202025-07-26T114157.714.webp"
+              alt="topNews"
+            />
+            <h1>
+              Max Verstappen dari Red Bull raih gelar juara dunia F1 keempat di
+              Las Vegas
+            </h1>
+            <p>
+              Max Verstappen memenangi kejuaraan keempatnya berturut-turut di
+              Grand Prix Las Vegas saat ia finis kelima, di depan rival gelar
+              Lando Norris pada hari Sabtu. Hasil tersebut memberi Verstappen,
+              27, keunggulan yang tak terkejar sebanyak 63 poin atas Norris dari
+              McLaren dengan dua balapan tersisa. Mercedes memenangi balapan
+              dengan posisi satu-dua yang dipimpin oleh George Russell .
+            </p>
+          </div>
+        </article>
+        <article>
+          <div class="topNews">
+            <img
+              src="https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000000/fom-website/2025/Power%20Rankings%202025/Power-Rankings-Hero-Image-16x9_25.webp"
+              alt="topNews"
+            />
+            <h1>Siapa pembalap yang tampil menonjol selama balapan ?</h1>
+            <p>
+              Pada akhir pekan di mana Sirkuit Spa-Francorchamps dilanda cuaca
+              cerah dan hujan deras, Oscar Piastri berhasil keluar sebagai
+              pemenang dan memperlebar keunggulan poinnya atas rekan setimnya di
+              McLaren, Lando Norris.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <aside>
+        <div class="news">
+          <div class="contentNews">
+            <img
+              src="https://media.formula1.com/image/upload/t_16by9Centre/c_fit,w_1584/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Belgium___Previews/2226796472.webp"
+              alt=""
+            />
+            <h4>Lewis membela anotelleli yang luar biasa setelah spa.</h4>
+          </div>
+          <div class="contentNews">
+            <img
+              src="https://media.formula1.com/image/upload/c_fit,w_1584/q_auto/v1740000000/fom-website/2025/Belgium/Tsudoda%20display%20header%20.webp"
+              alt=""
+            />
+            <h4>Yuki Tsunoda naik ke team RedBull</h4>
+          </div>
+          <div class="contentNews">
+            <img
+              src="https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_3392/q_auto/v1740000000/trackside-images/2025/F1_Grand_Prix_of_Belgium/2227255926.webp"
+              alt=""
+            />
+            <h4>Leclerc memangkan balapan di circiuit Monza Italia</h4>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Formula 1 Fan Page. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+        menuToggle.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

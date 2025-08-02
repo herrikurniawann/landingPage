@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #15151e;
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: white;
+}
+
+header {
+  background: #15151e;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+nav img {
+  height: 40px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  transition: 0.3s;
+  background: #222;
+  border-radius: 5px;
+  color: red;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle .bar {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.menu-toggle.active .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  background: #15151e;
+  color: white;
+}
+
+#content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+article {
+  background: #1a1a2e;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.topNews img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.topNews h1 {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+aside {
+  flex: 1;
+  background: #1a1a2e;
+  padding: 15px;
+  height: 100%;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.contentNews {
+  margin-bottom: 15px;
+}
+
+.contentNews img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.contentNews h4 {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #ffff;
+}
+
+footer {
+  background: #15151e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+  }
+
+  .menu-toggle {
+    display: flex;
+    margin-top: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    margin-top: 10px;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  nav ul li {
+    width: 100%;
+  }
+
+  nav ul li a {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  #content, aside {
+    width: 100%;
+  }
+}
